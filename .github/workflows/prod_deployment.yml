@@ -17,7 +17,7 @@ jobs:
       - run: databricks bundle deploy
         working-directory: lakehouse_analytics
         env:
-          DATABRICKS_TOKEN: ${{ secret.sp_token }}
+          DATABRICKS_TOKEN: ${{ secrets.sp_token }}
           DATABRICS_BUNDLE_ENV: prod
   
 
