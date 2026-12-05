@@ -1,0 +1,24 @@
+name: 'production deployment'
+concurrency: 1
+
+on:
+  push:
+    branches:
+      - main
+jobs:
+  deploy:
+    name: 'deploy bundle'
+    runs-on: ubuntu-latest
+
+    steps:
+    # Checkout the current repo.
+      - uses: action/checkout@v3
+      - uses: databricks/setup-cli@main
+      - run: databricks bundle deploy
+        working-directory: lakehouse_analytics
+        env:
+          DATABRICKS_TOKEN: ${{ secret.sp_token }}
+          DATABRICS_BUNDLE_ENV: prod
+  
+
+
