@@ -1,5 +1,4 @@
 # This is a Declarative Automation Bundle definition for lakehouse_analytic.
-# See https://docs.databricks.com/dev-tools/bundles/index.html for documentation.
 bundle:
   name: lakehouse_analytic
   uuid: 6ac690e5-2446-4334-a5e5-8053e2852a57
