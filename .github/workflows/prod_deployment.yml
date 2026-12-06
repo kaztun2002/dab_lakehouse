@@ -19,7 +19,7 @@ jobs:
         working-directory: lakehouse_analytic
         env:
           DATABRICKS_TOKEN: ${{ secrets.sp_token }}
-          DATABRICS_BUNDLE_ENV: prod
+          DATABRICKS_BUNDLE_ENV: prod
   
 
 
